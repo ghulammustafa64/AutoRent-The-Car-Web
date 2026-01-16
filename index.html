@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoRent Pro | Premium Car Rental</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="main-header">
+            <div class="container">
+                <nav class="navbar">
+                    <a href="#" class="logo">
+                        <i class="fas fa-car"></i>
+                        <span>AutoRent</span>Pro
+                    </a>
+                    
+                    <div class="menu-toggle" id="mobile-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    
+                    <ul class="nav-menu">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#cars" class="nav-link">Cars</a></li>
+                        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                        <li><a href="#benefits" class="nav-link">Benefits</a></li>
+                        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    
+                    <div class="nav-actions">
+                        <a href="#" class="btn-primary">
+                            <i class="fas fa-calendar-check"></i>
+                            Book Now
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero-section" id="home">
+                <div class="hero-overlay"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1 class="hero-title">Find Your Perfect Ride</h1>
+                            <p class="hero-subtitle">Premium cars at affordable rates. Book online in minutes.</p>
+                        </div>
+                        
+                        <div class="search-box">
+                            <div class="search-tabs">
+                                <button class="search-tab active" data-tab="daily">Daily Rental</button>
+                                <button class="search-tab" data-tab="weekly">Weekly Rental</button>
+                                <button class="search-tab" data-tab="monthly">Monthly Rental</button>
+                            </div>
+                            
+                            <form class="search-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="location">
+                                            <i class="fas fa-map-marker-alt"></i>
+                                            Pick-up Location
+                                        </label>
+                                        <input type="text" id="location" placeholder="Enter city or airport">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="pickup-date">
+                                            <i class="fas fa-calendar-alt"></i>
+                                            Pick-up Date
+                                        </label>
+                                        <input type="text" id="pickup-date" class="date-input" placeholder="Select date">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="return-date">
+                                            <i class="fas fa-calendar-alt"></i>
+                                            Return Date
+                                        </label>
+                                        <input type="text" id="return-date" class="date-input" placeholder="Select date">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="car-type">
+                                            <i class="fas fa-car"></i>
+                                            Car Type
+                                        </label>
+                                        <select id="car-type">
+                                            <option value="">All Car Types</option>
+                                            <option value="economy">Economy</option>
+                                            <option value="suv">SUV</option>
+                                            <option value="luxury">Luxury</option>
+                                            <option value="van">Van</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="passengers">
+                                            <i class="fas fa-user-friends"></i>
+                                            Passengers
+                                        </label>
+                                        <select id="passengers">
+                                            <option value="1">1 Passenger</option>
+                                            <option value="2">2 Passengers</option>
+                                            <option value="3">3 Passengers</option>
+                                            <option value="4">4 Passengers</option>
+                                            <option value="5+">5+ Passengers</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <button type="submit" class="btn-primary search-btn">
+                                            <i class="fas fa-search"></i>
+                                            Search Cars
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="featured-cars" id="cars">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Featured Cars</h2>
+                        <p>Choose from our wide selection of premium vehicles</p>
+                    </div>
+                    
+                    <div class="cars-grid">
+                        <div class="car-card">
+                            <div class="car-image">
+                                <img src="./assets/car1.jpeg" alt="BMW 3 Series">
+                                <span class="car-badge">Popular</span>
+                            </div>
+                            <div class="car-info">
+                                <div class="car-header">
+                                    <h3>BMW 3 Series</h3>
+                                    <div class="car-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.8</span>
+                                    </div>
+                                </div>
+                                <p class="car-description">Luxury sedan with premium features and comfort</p>
+                                <div class="car-details">
+                                    <div class="car-feature">
+                                        <i class="fas fa-user-friends"></i>
+                                        <span>5 Seats</span>
+                                    </div>
+                                    <div class="car-feature">
+                                        <i class="fas fa-gas-pump"></i>
+                                        <span>Petrol</span>
+                                    </div>
+                                    <div class="car-feature">
+                                        <i class="fas fa-cogs"></i>
+                                        <span>Automatic</span>
+                                    </div>
+                                </div>
+                                <div class="car-footer">
+                                    <div class="car-price">
+                                        <span class="price">$89</span>
+                                        <span class="period">/day</span>
+                                    </div>
+                                    <button class="btn-primary book-btn">
+                                        <i class="fas fa-calendar-check"></i>
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-image">
+                                <img src="./assets/car2.jpeg" alt="Toyota RAV4">
+                                <span class="car-badge">Best Value</span>
+                            </div>
+                            <div class="car-info">
+                                <div class="car-header">
+                                    <h3>Toyota RAV4</h3>
+                                    <div class="car-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.6</span>
+                                    </div>
+                                </div>
+                                <p class="car-description">Reliable SUV perfect for family trips</p>
+                                <div class="car-details">
+                                    <div class="car-feature">
+                                        <i class="fas fa-user-friends"></i>
+                                        <span>5 Seats</span>
+                                    </div>
+                                    <div class="car-feature">
+                                        <i class="fas fa-gas-pump"></i>
+                                        <span>Hybrid</span>
+                                    </div>
+                                    <div class="car-feature">
+                                        <i class="fas fa-cogs"></i>
+                                        <span>Automatic</span>
+                                    </div>
+                                </div>
+                                <div class="car-footer">
+                                    <div class="car-price">
+                                        <span class="price">$65</span>
+                                        <span class="period">/day</span>
+                                    </div>
+                                    <button class="btn-primary book-btn">
+                                        <i class="fas fa-calendar-check"></i>
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-image">
+                                <img src="./assets/car3.jpeg" alt="Mercedes Benz">
+                                <span class="car-badge">Luxury</span>
+                            </div>
+                            <div class="car-info">
+                                <div class="car-header">
+                                    <h3>Mercedes E-Class</h3>
+                                    <div class="car-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.9</span>
+                                    </div>
+                                </div>
+                                <p class="car-description">Executive luxury with advanced technology</p>
+                                <div class="car-details">
+                                    <div class="car-feature">
+                                        <i class="fas fa-user-friends"></i>
+                                        <span>5 Seats</span>
+                                    </div>
+                                    <div class="car-feature">
+                                        <i class="fas fa-gas-pump"></i>
+                                        <span>Diesel</span>
+                                    </div>
+                                    <div class="car-feature">
+                                        <i class="fas fa-cogs"></i>
+                                        <span>Automatic</span>
+                                    </div>
+                                </div>
+                                <div class="car-footer">
+                                    <div class="car-price">
+                                        <span class="price">$129</span>
+                                        <span class="period">/day</span>
+                                    </div>
+                                    <button class="btn-primary book-btn">
+                                        <i class="fas fa-calendar-check"></i>
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-image">
+                                <img src="./assets/car4.jpeg" alt="Honda Civic">
+                            </div>
+                            <div class="car-info">
+                                <div class="car-header">
+                                    <h3>Honda Civic</h3>
+                                    <div class="car-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.5</span>
+                                    </div>
+                                </div>
+                                <p class="car-description">Fuel-efficient compact car for city driving</p>
+                                <div class="car-details">
+                                    <div class="car-feature">
+                                        <i class="fas fa-user-friends"></i>
+                                        <span>5 Seats</span>
+                                    </div>
+                                    <div class="car-feature">
+                                        <i class="fas fa-gas-pump"></i>
+                                        <span>Petrol</span>
+                                    </div>
+                                    <div class="car-feature">
+                                        <i class="fas fa-cogs"></i>
+                                        <span>Manual</span>
+                                    </div>
+                                </div>
+                                <div class="car-footer">
+                                    <div class="car-price">
+                                        <span class="price">$45</span>
+                                        <span class="period">/day</span>
+                                    </div>
+                                    <button class="btn-primary book-btn">
+                                        <i class="fas fa-calendar-check"></i>
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="view-all">
+                        <a href="#" class="btn-secondary">
+                            View All Cars
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="how-it-works" id="how-it-works">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>How It Works</h2>
+                        <p>Rent a car in three simple steps</p>
+                    </div>
+                    
+                    <div class="steps-grid">
+                        <div class="step-card">
+                            <div class="step-icon">
+                                <i class="fas fa-car"></i>
+                                <div class="step-number">1</div>
+                            </div>
+                            <h3>Choose Your Car</h3>
+                            <p>Browse our wide selection of vehicles and pick the one that fits your needs</p>
+                        </div>
+                        
+                        <div class="step-card">
+                            <div class="step-icon">
+                                <i class="fas fa-calendar-check"></i>
+                                <div class="step-number">2</div>
+                            </div>
+                            <h3>Pick Date & Time</h3>
+                            <p>Select your pickup and return dates with our easy booking system</p>
+                        </div>
+                        
+                        <div class="step-card">
+                            <div class="step-icon">
+                                <i class="fas fa-road"></i>
+                                <div class="step-number">3</div>
+                            </div>
+                            <h3>Drive Away</h3>
+                            <p>Complete quick paperwork and hit the road with your perfect car</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="benefits-section" id="benefits">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Why Choose AutoRent Pro</h2>
+                        <p>Experience the difference with our premium service</p>
+                    </div>
+                    
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Fully Insured</h3>
+                            <p>Comprehensive insurance included with every rental for your peace of mind</p>
+                        </div>
+                        
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h3>24/7 Support</h3>
+                            <p>Round-the-clock customer service to assist you anytime, anywhere</p>
+                        </div>
+                        
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-snowflake"></i>
+                            </div>
+                            <h3>Free Cancellation</h3>
+                            <p>Cancel up to 24 hours before pickup with no fees or penalties</p>
+                        </div>
+                        
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-gas-pump"></i>
+                            </div>
+                            <h3>Full Tank</h3>
+                            <p>All cars come with a full tank of fuel, ready for your journey</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="testimonials" id="testimonials">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Customer Reviews</h2>
+                        <p>What our customers say about their experience</p>
+                    </div>
+                    
+                    <div class="testimonials-slider">
+                        <div class="slider-container">
+                            <div class="testimonial-card active">
+                                <div class="testimonial-content">
+                                    <div class="testimonial-rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <p class="testimonial-text">"Best car rental experience ever! The BMW was in perfect condition and the pickup process was seamless. Will definitely use again!"</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-image">
+                                            <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Michael Chen">
+                                        </div>
+                                        <div class="author-info">
+                                            <h4>Michael Chen</h4>
+                                            <p>Business Traveler</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="testimonial-card">
+                                <div class="testimonial-content">
+                                    <div class="testimonial-rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <p class="testimonial-text">"Perfect family vacation car! The RAV4 had plenty of space for all our luggage and was very fuel-efficient. Excellent service!"</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-image">
+                                            <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Sarah Johnson">
+                                        </div>
+                                        <div class="author-info">
+                                            <h4>Sarah Johnson</h4>
+                                            <p>Family Vacation</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="testimonial-card">
+                                <div class="testimonial-content">
+                                    <div class="testimonial-rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <p class="testimonial-text">"The Mercedes was absolutely stunning! Made my business trip feel like a luxury vacation. 5-star service from start to finish."</p>
+                                    <div class="testimonial-author">
+                                        <div class="author-image">
+                                            <img src="https://images.pexels.com/photos/1181695/pexels-photo-1181695.jpeg?auto=compress&cs=tinysrgb&w=600" alt="David Wilson">
+                                        </div>
+                                        <div class="author-info">
+                                            <h4>David Wilson</h4>
+                                            <p>Executive Client</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="slider-controls">
+                            <button class="slider-btn prev-btn">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <div class="slider-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <button class="slider-btn next-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta-section">
+                <div class="container">
+                    <div class="cta-content">
+                        <h2>Ready to Hit the Road?</h2>
+                        <p>Book your perfect car today and enjoy your journey with AutoRent Pro</p>
+                        <div class="cta-buttons">
+                            <a href="#" class="btn-primary">
+                                <i class="fas fa-calendar-check"></i>
+                                Book Now
+                            </a>
+                            <a href="#" class="btn-secondary">
+                                <i class="fas fa-phone-alt"></i>
+                                Call Us: 1-800-AUTO-RENT
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer" id="contact">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <a href="#" class="footer-logo">
+                            <i class="fas fa-car"></i>
+                            <span>AutoRent</span>Pro
+                        </a>
+                        <p class="footer-description">Premium car rental service with the best vehicles and customer experience.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#cars">Cars</a></li>
+                            <li><a href="#how-it-works">How It Works</a></li>
+                            <li><a href="#benefits">Benefits</a></li>
+                            <li><a href="#testimonials">Reviews</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>Contact Us</h3>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>123 Drive Street, Auto City, AC 10001</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span>1-800-AUTO-RENT</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>info@autorentpro.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3>Newsletter</h3>
+                        <p>Subscribe for deals and updates</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2024 AutoRent Pro. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="datepicker-modal" id="datepicker-modal">
+            <div class="datepicker-content">
+                <div class="datepicker-header">
+                    <h3>Select Date</h3>
+                    <button class="close-datepicker">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="datepicker-body">
+                    <div class="month-selector">
+                        <button class="month-nav prev-month">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <h4 class="current-month">June 2024</h4>
+                        <button class="month-nav next-month">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="calendar-days">
+                    </div>
+                </div>
+                <div class="datepicker-footer">
+                    <button class="btn-secondary cancel-date">Cancel</button>
+                    <button class="btn-primary apply-date">Apply Date</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="booking-modal" id="booking-modal">
+            <div class="booking-content">
+                <div class="booking-header">
+                    <h3>Book Your Car</h3>
+                    <button class="close-booking">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="booking-body">
+                </div>
+                <div class="booking-footer">
+                    <button class="btn-secondary cancel-booking">Cancel</button>
+                    <button class="btn-primary confirm-booking">Confirm Booking</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="app.js"></script>
+</html>
